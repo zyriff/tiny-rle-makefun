@@ -1,0 +1,1 @@
+import*as a from'fs';let p='/input/',i=a.readdirSync(p)[0];a.writeFileSync('/output/'+i.slice(0,-2)+'out',(a.readFileSync(p+i)+'').replace(/.*\n/,'').replace(/(.)\1*/g,m=>m.length+m[0]))
